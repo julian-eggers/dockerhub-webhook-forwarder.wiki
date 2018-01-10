@@ -24,7 +24,7 @@ docker run \
 --restart=always \
 -p 80:8080 \
 --memory=200m \
-jeggers/dockerhub-webhook-forwarder:0.6.4-RELEASE \
+jeggers/dockerhub-webhook-forwarder:latest \
 --request.token=SGgnlkwnk3h4bzu3hb4z \
 --webhookevent.forward.awssqs.access-key=AKIAI7G4LXOXXXXXXXXX \
 --webhookevent.forward.awssqs.secret-key=gSncr3r5IgdpRZgXXXXXXXXXXXXxKnKaxhfTC \
