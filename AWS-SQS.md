@@ -1,5 +1,6 @@
-# Policy
-`{
+## Policy
+```
+{
     "Version": "2012-10-17",
     "Statement": [
         {
@@ -9,7 +10,8 @@
                 "sqs:GetQueueUrl",
                 "sqs:SendMessage"
             ],
-            "Resource": "arn:aws:sqs:eu-central-1:639870935710:dockerhub-webhook-events"
+            "Resource": "arn:aws:sqs:eu-central-1:xxxxxxxx:dockerhub-webhook-events"
         }
     ]
-}`
+}
+```
